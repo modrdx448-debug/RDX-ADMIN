@@ -1,0 +1,9 @@
+{
+  "status": true,
+  "data": {
+    "token": "RDX-12345",
+    "rng": 1730123456,
+    "version": "1.0.0"
+  },
+  "reason": "Access granted"
+}
